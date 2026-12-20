@@ -12,7 +12,7 @@
 				"order" : 100,
 				"text" : "URL da API",
 				"type" : "textinput",
-				"value" : "https://server.yakalo-trout.ts.net/api/monitor"
+				"value" : "http://server:8181/api/monitor"
 			},
 			"pollms" : 
 			{
