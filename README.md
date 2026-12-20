@@ -232,7 +232,7 @@ The dashboard URL and synchronization interval can be configured directly in <b>
 </p>
 
 <pre>
-const API_URL = "http://server:8181/api/monitor";
+const API_URL = "/api/monitor";
 const POLL_MS = 2000;
 </pre>
 
