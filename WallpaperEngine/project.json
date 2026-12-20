@@ -12,7 +12,7 @@
 				"order" : 100,
 				"text" : "URL da API",
 				"type" : "textinput",
-				"value" : "http://server.yakalo-trout.ts.net:8181/api/rainmeter"
+				"value" : "https://server.yakalo-trout.ts.net/api/monitor"
 			},
 			"pollms" : 
 			{
